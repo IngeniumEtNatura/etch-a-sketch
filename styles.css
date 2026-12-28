@@ -1,5 +1,16 @@
+form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding-bottom: 10px;
+}
+
 .container {
-    outline-style: solid;
+    outline-style: double;
     outline-color: black;
-    padding: 5px;
+    width: 960px;
+    height: 960px;
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
 }
