@@ -22,6 +22,10 @@ function gridGeneration () {
         square.style.outline = "1px solid black";
 
         container.appendChild(square);
+
+        square.addEventListener("mouseover", function() {
+            square.style.backgroundColor = "#87788b";
+        })
     }
 }
 gridGeneration();
