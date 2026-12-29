@@ -10,6 +10,22 @@ const container = document.querySelector(".container")
         // Create square, assign properties/styling, attach event listener, append to container
     // IF squares exist, remove them before generating new grid on form submission
 
+function gridGeneration () {
+    const x = input.valueAsNumber;
+    const total = x * x;
+    const size = container.clientWidth / x;
+
+    for ( let i = 0; i < total; i++) {
+        const square = document.createElement("div");
+        square.style.height = size + "px";
+        square.style.width = size + "px";
+        square.style.outline = "1px solid black";
+
+        container.appendChild(square);
+    }
+}
+gridGeneration();
+
 // Create function for the drawing aspect using 'hover'
     // Color should persis after mouse leaves sqaure
 
