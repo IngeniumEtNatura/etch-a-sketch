@@ -1,6 +1,6 @@
 // DOM References
 const input = document.querySelector("#grid")
-const generate = document.querySelector("#generate")
+const form = document.querySelector("form")
 const container = document.querySelector(".container")
 
 // Create function for grid generation
@@ -14,6 +14,8 @@ function gridGeneration () {
     const x = input.valueAsNumber;
     const total = x * x;
     const size = container.clientWidth / x;
+
+    container.replaceChildren();
 
     for ( let i = 0; i < total; i++) {
         const square = document.createElement("div");
@@ -29,6 +31,11 @@ function gridGeneration () {
     }
 }
 gridGeneration();
+
+form.addEventListener("submit", function(event) {
+    event.preventDefault();
+    gridGeneration();
+});
 
 // Create function for the drawing aspect using 'hover'
     // Color should persis after mouse leaves sqaure
