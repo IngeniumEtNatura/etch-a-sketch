@@ -3,13 +3,7 @@ const input = document.querySelector("#grid")
 const form = document.querySelector("form")
 const container = document.querySelector(".container")
 
-// Create function for grid generation
-    // 'Default' should be a 16 x 16 grid on page load
-    // User input should be taken, squared, and then that many squares produced
-        // Square size = Container width / User input
-        // Create square, assign properties/styling, attach event listener, append to container
-    // IF squares exist, remove them before generating new grid on form submission
-
+//Function
 function gridGeneration () {
     const x = input.valueAsNumber;
     const total = x * x;
@@ -21,7 +15,6 @@ function gridGeneration () {
         const square = document.createElement("div");
         square.style.height = size + "px";
         square.style.width = size + "px";
-        square.style.outline = "1px solid black";
 
         container.appendChild(square);
 
@@ -32,10 +25,19 @@ function gridGeneration () {
 }
 gridGeneration();
 
+// Event Listener
 form.addEventListener("submit", function(event) {
     event.preventDefault();
     gridGeneration();
 });
+
+
+// Create function for grid generation
+    // 'Default' should be a 16 x 16 grid on page load
+    // User input should be taken, squared, and then that many squares produced
+        // Square size = Container width / User input
+        // Create square, assign properties/styling, attach event listener, append to container
+    // IF squares exist, remove them before generating new grid on form submission
 
 // Create function for the drawing aspect using 'hover'
     // Color should persis after mouse leaves sqaure
