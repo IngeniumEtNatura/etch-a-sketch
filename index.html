@@ -8,11 +8,22 @@
     <script src="javascript.js" defer></script>
 </head>
 <body>
-    <form>
-        <label for="grid">Squares per side (1-100):</label>
-        <input type="number" value="16" id="grid" min="1" max="100" required>
-        <input type="submit" value="Generate Grid" id="generate">
-    </form>
-    <div class="container"></div>
+    <div id="etch-a-sketch">
+        <div class="header">
+            <span>MAGIC</span>
+            <h1>Etch A Sketch<sup>&reg;</sup></h1>
+            <span>SCREEN</span>
+        </div>
+        <div class="container"></div>
+        <div class="control-panel">
+            <div class="knob"></div>
+            <form>
+                <label for="grid">Squares per side (1-100):</label>
+                <input type="number" value="16" id="grid" min="1" max="100" required>
+                <input type="submit" value="Generate Grid" id="generate">
+            </form>
+            <div class="knob"></div>
+        </div>
+    </div>
 </body>
 </html>
