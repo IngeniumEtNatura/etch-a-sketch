@@ -15,11 +15,16 @@ function gridGeneration () {
         const square = document.createElement("div");
         square.style.height = size + "px";
         square.style.width = size + "px";
+        let opacity = 0;
 
         container.appendChild(square);
 
         square.addEventListener("mouseover", function() {
             square.style.backgroundColor = "#87788b";
+                if (opacity < 1.0) {
+                    opacity += 0.1;
+                    square.style.opacity = opacity;
+                }
         })
     }
 }
